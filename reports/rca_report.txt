@@ -1,0 +1,41 @@
+════════════════════════════════════════════════════════════
+  ROOT CAUSE ANALYSIS ENGINE
+════════════════════════════════════════════════════════════
+  Generated: 2026-05-31 13:56:36
+
+^^ Revenue decreased 100.0% month-over-month
+   Previous month (2018-08): R$993,832.90
+   Current month  (2018-09): R$166.46
+
+
+──────────────────────────────────────────────────
+  PRIMARY CAUSE: Category Analysis
+──────────────────────────────────────────────────
+  RED kitchen_dining_laundry_garden_furniture  -93.3%  (R$-2,011)
+
+──────────────────────────────────────────────────
+  SECONDARY CAUSE: Regional Analysis
+──────────────────────────────────────────────────
+  RED State SP     -100.0%  (R$-449,715)
+
+──────────────────────────────────────────────────
+  TERTIARY CAUSE: Repeat Purchase Rate
+──────────────────────────────────────────────────
+  RED Repeat purchases: -100.0%
+
+──────────────────────────────────────────────────
+  EXECUTIVE SUMMARY
+──────────────────────────────────────────────────
+  Revenue decreased 100.0%.
+  Primary reason:   kitchen_dining_laundry_garden_furniture sales decreased 93.3%.
+  Secondary reason: Repeat purchases fell 100.0%.
+
+──────────────────────────────────────────────────
+  RECOMMENDED ACTIONS
+──────────────────────────────────────────────────
+  1. Investigate top declining categories — supplier or demand issue?
+  2. Run targeted promotions in worst-performing states.
+  3. Launch win-back campaign for lapsed repeat buyers.
+  4. Review late deliveries — may correlate with satisfaction drop.
+
+════════════════════════════════════════════════════════════
